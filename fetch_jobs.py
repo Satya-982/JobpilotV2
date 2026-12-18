@@ -10,7 +10,7 @@ if not KEY:
     sys.exit("RAPIDAPI_KEY secret is missing: add it in repo Settings > Secrets > Actions")
 
 def search(query):
-    qs = urllib.parse.urlencode({"query": query, "page": "1", "num_pages": "1", "country": "in", "date_posted": "today"})
+    qs = urllib.parse.urlencode({"query": query, "page": "1", "num_pages": "1", "country": "in", "date_posted": "3days"})
     req = urllib.request.Request("https://jsearch.p.rapidapi.com/search?" + qs,
         headers={"X-RapidAPI-Key": KEY, "X-RapidAPI-Host": "jsearch.p.rapidapi.com"})
     with urllib.request.urlopen(req, timeout=40) as r:
