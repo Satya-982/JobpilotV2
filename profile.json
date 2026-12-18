@@ -1,0 +1,112 @@
+{
+  "name": "Kota Satyanarayana Marrivada",
+  "headline": "Software Developer | AI/ML Engineer (Entry-Level)",
+  "contact": {
+    "location": "Nidadavole, Andhra Pradesh, India",
+    "email": "satyamarrivadai08@gmail.com",
+    "phone": "9492017706",
+    "linkedin": "linkedin.com/in/satya-marrivada-1292ab370",
+    "github": "github.com/Satya-982"
+  },
+  "summary": "M.Tech (AI/ML) student and entry-level software developer who builds and deploys Python-based AI applications: bilingual Telugu/English LLM advisory systems, deep-learning image classifiers and computer-vision apps. Authored an IEEE-format research paper and won 2nd prize in the poster presentation at Researchers' Day, VIT. Strong communicator with classroom teaching experience. Open to relocation; seeking a Software Developer or Junior AI/ML Engineer role.",
+  "skills": [
+    [
+      "Languages",
+      "Python, SQL, JavaScript, HTML, CSS"
+    ],
+    [
+      "AI / ML",
+      "Machine Learning, Deep Learning, CNN, Transfer Learning, NLP (NLTK), Computer Vision (OpenCV, DeepFace), LLM Integration, Prompt Engineering"
+    ],
+    [
+      "Frameworks & Libraries",
+      "TensorFlow, Keras, Scikit-learn, Pandas, NumPy, Flask, Streamlit"
+    ],
+    [
+      "Tools & Platforms",
+      "Git, GitHub, OpenRouter, Groq, Render, Power BI, Excel, Jupyter Notebook, VS Code"
+    ]
+  ],
+  "experience": [
+    {
+      "title": "English Language Instructor",
+      "org": "Sasi Educational Foundation, Velivennu",
+      "dates": "2026 - Present",
+      "bullets": [
+        "Teach English communication and language skills to students; plan lessons and assess progress.",
+        "Build presentation and mentoring skills alongside M.Tech studies."
+      ]
+    },
+    {
+      "title": "Python Full Stack Developer Intern",
+      "org": "NRI Institute of Technology",
+      "dates": "Feb 2023",
+      "bullets": [
+        "Developed web application features using Python, Flask, HTML, CSS, JavaScript and SQL."
+      ]
+    },
+    {
+      "title": "Data Science Intern",
+      "org": "InAmigos Foundation / Oasis Infobyte",
+      "dates": "",
+      "bullets": [
+        "Built Iris classification, email spam detection and sales prediction models with Scikit-learn and Pandas."
+      ]
+    },
+    {
+      "title": "Artificial Intelligence Intern",
+      "org": "CodSoft",
+      "dates": "",
+      "bullets": [
+        "Built a rule-based chatbot and a Tic-Tac-Toe AI using Minimax with Alpha-Beta pruning."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "BilinguaAgent - Telugu/English AI Advisory for Aquaculture Farmers",
+      "bullets": [
+        "Built end to end: Flask web app and PWA deployed live on Render; LLM via OpenRouter with a DuckDuckGo search pipeline and bilingual system prompts.",
+        "Authored IEEE-format paper; presented at Researchers' Day, VIT (2nd prize, poster presentation)."
+      ]
+    },
+    {
+      "name": "Tomato Leaf Disease Detection (B.Tech Capstone)",
+      "bullets": [
+        "CNN-based image classifier for crop disease detection using TensorFlow and Keras."
+      ]
+    },
+    {
+      "name": "Emotion-Aware Adaptive AI Tutor; Virtual Herbal Garden AR (Smart India Hackathon 2024)",
+      "bullets": [
+        "Tutor adapts to learner emotion using DeepFace and OpenCV; AR herbal garden app built with AR.js for SIH 2024."
+      ]
+    }
+  ],
+  "apps": [
+    "AI Aqua Chatbot - bilingual aquaculture advisory chatbot",
+    "Stock Market Advisor - stockmarketadvisor.streamlit.app",
+    "JobPilot - PWA for daily job feed and resume tailoring"
+  ],
+  "education": [
+    [
+      "M.Tech, Artificial Intelligence & Machine Learning",
+      "Vishnu Institute of Technology (VIT), Bhimavaram",
+      "CGPA 7.48 | Expected 2027"
+    ],
+    [
+      "B.Tech, Computer Science & Engineering",
+      "NRI Institute of Technology, Guntur",
+      "CGPA 7.67"
+    ]
+  ],
+  "certifications": [
+    "2nd Prize, Poster Presentation - Researchers' Day, Vishnu Institute of Technology",
+    "NPTEL Silver Medal - Internet of Things",
+    "NPTEL Elite - Research Methodology",
+    "IBM - Prompt Engineering",
+    "CDPA - Certified Data & Programming Associate",
+    "Microsoft Excel - Udemy",
+    "Smart India Hackathon 2024 - Participant"
+  ]
+}

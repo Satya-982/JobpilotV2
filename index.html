@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2563eb"><title>JobPilot</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>JobPilot</h1><span id="updated"></span></header>
+<main>
+ <section id="tab-jobs" class="tab active">
+  <div class="bar">
+   <select id="win"><option value="1">Last 24 h</option><option value="3">3 days</option><option value="7">7 days</option><option value="30">30 days</option></select>
+   <input id="q" placeholder="Filter title / company / place">
+   <button id="refresh">Refresh</button>
+  </div>
+  <div id="jobs"></div>
+ </section>
+ <section id="tab-resume" class="tab">
+  <div class="card"><h2>Contact</h2>
+   <label>Email<input id="c-email" type="email"></label><label>Phone<input id="c-phone" type="tel"></label>
+   <label>Headline<input id="c-headline"></label>
+  </div>
+  <div class="card"><h2>Resume data (JSON)</h2>
+   <textarea id="profile-json" rows="14" spellcheck="false"></textarea>
+   <div class="row"><button id="save-profile">Save</button><button id="reset-profile" class="ghost">Reset to default</button></div>
+   <p class="hint">Keep wording factual. Tailoring only reorders or rephrases what is here.</p>
+  </div>
+  <div class="card"><h2>Preview (ATS-friendly, 1 column)</h2><div id="resume-base" class="resume"></div>
+   <button class="printbtn" data-target="resume-base">Save as PDF / Print</button></div>
+ </section>
+ <section id="tab-tailor" class="tab">
+  <div class="card"><h2>Job description</h2>
+   <label>Job title<input id="t-title"></label>
+   <textarea id="jd" rows="9" placeholder="Paste the full job description here"></textarea>
+   <div class="row"><button id="analyze">Analyze keywords</button><button id="tailor-local" class="ghost">Quick tailor</button><button id="tailor-ai">AI tailor</button></div>
+   <p class="hint">AI tailor needs your Anthropic API key (Settings). Quick tailor works offline.</p>
+  </div>
+  <div id="analysis" class="card" hidden></div>
+  <div id="tailored-card" class="card" hidden><h2>Tailored resume</h2><div id="gaps"></div>
+   <div id="resume-tailored" class="resume"></div>
+   <button class="printbtn" data-target="resume-tailored">Save as PDF / Print</button></div>
+ </section>
+ <section id="tab-settings" class="tab">
+  <div class="card"><h2>Notifications</h2>
+   <button id="notif">Enable notifications</button>
+   <label>Minimum match % to notify<input id="s-min" type="number" min="0" max="100" value="0"></label>
+   <p class="hint">For reliable phone push even when the app is closed, install the free ntfy app and subscribe to your topic (see README). Browser notifications fire when the app syncs.</p>
+  </div>
+  <div class="card"><h2>AI tailoring</h2>
+   <label>Anthropic API key<input id="s-key" type="password" autocomplete="off" placeholder="sk-ant-..."></label>
+   <label>Model<input id="s-model" value="claude-sonnet-5-5"></label>
+   <p class="hint">Stored only on this device. Requests go directly from your phone to Anthropic.</p>
+  </div>
+  <div class="card"><h2>Jobs source</h2>
+   <label>jobs.json URL<input id="s-url" value="jobs.json"></label>
+   <button id="save-settings">Save settings</button>
+  </div>
+ </section>
+</main>
+<nav>
+ <button data-tab="jobs" class="on">Jobs</button><button data-tab="resume">Resume</button>
+ <button data-tab="tailor">Tailor</button><button data-tab="settings">Settings</button>
+</nav>
+<script src="app.js"></script>
+</body></html>
